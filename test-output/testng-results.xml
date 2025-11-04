@@ -1,0 +1,151 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="6" passed="5" failed="1" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2025-11-04T15:37:46 IST" name="Suite" finished-at="2025-11-04T15:40:26 IST" duration-ms="159987">
+    <groups>
+      <group name="cucumber">
+        <method signature="AbstractTestNGCucumberTests.runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" name="runScenario" class="io.cucumber.testng.AbstractTestNGCucumberTests"/>
+      </group> <!-- cucumber -->
+    </groups>
+    <test started-at="2025-11-04T15:37:46 IST" name="Test" finished-at="2025-11-04T15:40:26 IST" duration-ms="159987">
+      <class name="com.runner.TestRunner2">
+        <test-method is-config="true" signature="setUpClass(org.testng.ITestContext)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:37:46 IST" name="setUpClass" finished-at="2025-11-04T15:37:47 IST" duration-ms="1083" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA[org.testng.TestRunner@34626d4]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUpClass -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:37:47 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-04T15:38:10 IST" duration-ms="22549" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify that user can search buses successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["RedBus Bus Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:38:10 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-04T15:38:30 IST" duration-ms="19728" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify that user can search buses successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["RedBus Bus Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:38:30 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-04T15:38:50 IST" duration-ms="20685" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify that user can search buses successfully"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["RedBus Bus Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:38:50 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-04T15:39:39 IST" duration-ms="48888" status="FAIL">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify that user can search buses with women-only booking option"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["RedBus Bus Booking"]]>
+              </value>
+            </param>
+          </params>
+          <exception class="org.openqa.selenium.TimeoutException">
+            <message>
+              <![CDATA[Expected condition failed: waiting for element to be clickable: By.xpath: //div[normalize-space()='Booking for women'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\pajogi\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61506}, goog:processID: 25476, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61506/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cada607c06395bc72c6d415fe217cc69]]>
+            </message>
+            <full-stacktrace>
+              <![CDATA[org.openqa.selenium.TimeoutException: Expected condition failed: waiting for element to be clickable: By.xpath: //div[normalize-space()='Booking for women'] (tried for 30 second(s) with 500 milliseconds interval)
+Build info: version: '4.14.0', revision: 'e5a96349ce'
+System info: os.name: 'Windows 11', os.arch: 'amd64', os.version: '10.0', java.version: '21.0.8'
+Driver info: org.openqa.selenium.chrome.ChromeDriver
+Capabilities {acceptInsecureCerts: false, browserName: chrome, browserVersion: 142.0.7444.60, chrome: {chromedriverVersion: 142.0.7444.59 (4b8153ab58d3..., userDataDir: C:\Users\pajogi\AppData\Loc...}, fedcm:accounts: true, goog:chromeOptions: {debuggerAddress: localhost:61506}, goog:processID: 25476, networkConnectionEnabled: false, pageLoadStrategy: normal, platformName: windows, proxy: Proxy(), se:cdp: ws://localhost:61506/devtoo..., se:cdpVersion: 142.0.7444.60, setWindowRect: true, strictFileInteractability: false, timeouts: {implicit: 0, pageLoad: 300000, script: 30000}, unhandledPromptBehavior: dismiss and notify, webauthn:extension:credBlob: true, webauthn:extension:largeBlob: true, webauthn:extension:minPinLength: true, webauthn:extension:prf: true, webauthn:virtualAuthenticators: true}
+Session ID: cada607c06395bc72c6d415fe217cc69
+at org.openqa.selenium.support.ui.WebDriverWait.timeoutException(WebDriverWait.java:84)
+at org.openqa.selenium.support.ui.FluentWait.until(FluentWait.java:230)
+at com.pages.WomenBookingPage.womenOnlyBookingAndSearch(WomenBookingPage.java:24)
+at com.stepDefinition.BusBooking.switchToWomenBooking(BusBooking.java:75)
+at ✽.user switches to booking for women(file:///C:/Users/pajogi/Sprint/Redbus/./src/test/java/com/Features/Profile.feature:19)
+]]>
+            </full-stacktrace>
+          </exception> <!-- org.openqa.selenium.TimeoutException -->
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:39:39 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-04T15:40:02 IST" duration-ms="22573" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify that user can search buses and apply AC & Sleeper filters"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["RedBus Bus Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method signature="runScenario(io.cucumber.testng.PickleWrapper,io.cucumber.testng.FeatureWrapper)[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:40:02 IST" name="runScenario" description="Runs Cucumber Scenarios" data-provider="scenarios" finished-at="2025-11-04T15:40:25 IST" duration-ms="23627" status="PASS">
+          <params>
+            <param index="0">
+              <value>
+                <![CDATA["Verify that user can search buses and apply AC & Sleeper filters"]]>
+              </value>
+            </param>
+            <param index="1">
+              <value>
+                <![CDATA["RedBus Bus Booking"]]>
+              </value>
+            </param>
+          </params>
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- runScenario -->
+        <test-method is-config="true" signature="tearDownClass()[pri:0, instance:com.runner.TestRunner2@5f8edcc5]" started-at="2025-11-04T15:40:25 IST" name="tearDownClass" finished-at="2025-11-04T15:40:26 IST" duration-ms="771" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- tearDownClass -->
+      </class> <!-- com.runner.TestRunner2 -->
+    </test> <!-- Test -->
+  </suite> <!-- Suite -->
+</testng-results>

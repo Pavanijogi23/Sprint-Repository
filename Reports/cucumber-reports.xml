@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="25.891" tests="1" skipped="0" failures="0" errors="0">
+<testcase classname="RedBus Bus Booking" name="Verify that user can search buses with women-only booking option - Example #1.1" time="24.955">
+<system-out><![CDATA[
+Given user launches the RedBus application..................................passed
+When I read data from Excel using "0".......................................passed
+And user switches to booking for women......................................passed
+Then bus search results should be displayed.................................passed
+]]></system-out>
+</testcase>
+</testsuite>

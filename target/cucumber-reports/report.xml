@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testsuite name="Cucumber" time="4.732" tests="1" skipped="0" failures="1" errors="0">
+<testcase classname="RedBus Booking" name="Book a bus ticket from Mumbai to Pune" time="4.499">
+<failure type="java.lang.NullPointerException" message="Cannot invoke &quot;org.openqa.selenium.support.ui.WebDriverWait.until(java.util.function.Function)&quot; because &quot;this.wait&quot; is null">
+<![CDATA[java.lang.NullPointerException: Cannot invoke "org.openqa.selenium.support.ui.WebDriverWait.until(java.util.function.Function)" because "this.wait" is null
+	at com.stepDefinition.BusBooking.selectSourceCity(BusBooking.java:32)
+	at ✽.User selects source city as "Mumbai"(file:///C:/Users/pajogi/Sprint/Redbus/./src/test/java/com/Features/Profile.feature:5)
+]]>
+</failure>
+<system-out><![CDATA[
+When User selects source city as "Mumbai"...................................failed
+And User selects destination city as "Pune".................................skipped
+And User selects journey date as "10-Nov-2025"..............................skipped
+And User clicks on the search button........................................skipped
+Then List of available buses should be displayed............................skipped
+]]></system-out>
+</testcase>
+</testsuite>
